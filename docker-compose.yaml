@@ -32,6 +32,8 @@ services:
       KC_HOSTNAME_STRICT: false
       KEYCLOAK_ADMIN: admin
       KEYCLOAK_ADMIN_PASSWORD: admin
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin        # постоянный admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
     command: [ "start-dev", "--import-realm" ]
     ports:
       - "8484:8080"
